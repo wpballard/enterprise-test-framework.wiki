@@ -1,8 +1,8 @@
 Excerpt from the core framework Global.java file: 
 
-private static String rallyTestSet=null;
-private static String rallyBuild=null;
-private static String rallyBuildNotes=null;
+private static String rallyTestSet=null;  
+private static String rallyBuild=null;  
+private static String rallyBuildNotes=null;  
 
 rallyBuild is automatically picked up from Jenkins and provides the Jenkins build number to the Rally reporting if no specific Rally build number is provided. Using the Rally Build number from Rally itself is helpful for companies who are more tightly integrated with Rally than many of our current projects are. Providing the Jenkins build # allows us to look up the specific Jenkins execution run and examine the results in greater detail. 
 
